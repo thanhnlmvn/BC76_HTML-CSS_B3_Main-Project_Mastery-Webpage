@@ -1,0 +1,111 @@
+/* GLOBAL CSS */
+/* reset css */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body,
+html {
+  font-family: "Stack Sans Headline", sans-serif;
+}
+
+.container {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: #1b1d2d;
+}
+
+.clear {
+  clear: both;
+}
+
+.button {
+  padding: 10px 30px;
+  background: #fdc800;
+  border-color: transparent;
+  font-weight: bold;
+  color: #052446;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* HEADER CSS */
+.header {
+  padding: 20px 0;
+}
+
+.header__logo a .logo__text {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.header__logo a .logo__icon {
+  display: inline-block;
+  width: 36px;
+  height: 36px;
+  line-height: 36px;
+  border-radius: 50%;
+  background-color: #002146;
+  color: #ebbc07;
+  text-align: center;
+  vertical-align: bottom;
+  margin-right: 5px;
+}
+
+.header__nav ul {
+  margin-top: 15px;
+}
+
+.header__nav li {
+  display: inline;
+  margin: 0 15px;
+}
+
+/* BANNER CSS */
+.banner {
+  background-image: url(./../img/2.jpg);
+  height: 81.5vh;
+  background-size: cover;
+}
+
+/* WELCOME CSS */
+.welcome {
+  margin: 70px 0;
+}
+
+.welcome__left,
+.welcome__right {
+  float: left;
+  width: 50%;
+}
+
+.welcome__left {
+  padding-right: 70px;
+}
+
+.welcome__left h2 {
+  color: #1b1d2d;
+  font-size: 30px;
+}
+
+.welcome__left p {
+  color: #a8a8a8;
+  margin: 25px 0;
+  font-size: 14px;
+}
+
+.welcome__right img {
+  width: 100%;
+  border-radius: 0 5px 5px 0;
+}
