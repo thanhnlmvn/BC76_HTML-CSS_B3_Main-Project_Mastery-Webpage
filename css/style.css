@@ -109,3 +109,62 @@ a {
   width: 100%;
   border-radius: 0 5px 5px 0;
 }
+
+/* NUMBER CSS */
+.number {
+  background-color: #f6f6f6;
+  padding: 50px 0;
+}
+
+.number__item {
+  float: left;
+  width: calc(100% / 4);
+}
+
+.number__item h3 {
+  float: left;
+  font-size: 55px;
+  margin-right: 15px;
+  font-weight: 900;
+}
+
+.number__item p {
+  font-size: 18px;
+  position: relative;
+  top: 12px;
+}
+
+/* SERVICES CSS */
+.services {
+  margin: 100px 0;
+  text-align: center;
+}
+
+.services__content .services__item {
+  float: left;
+  width: calc(100% / 4);
+}
+
+.item--left {
+  padding: 20px 10px 20px 0;
+}
+
+.item--mid {
+  padding: 20px 10px;
+}
+
+.item--right {
+  padding: 20px 0 20px 10px;
+}
+
+.services__item .item__bg {
+  background-color: #002146;
+  color: white;
+  padding: 40px;
+  border-radius: 5px;
+}
+
+.item__bg svg {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
