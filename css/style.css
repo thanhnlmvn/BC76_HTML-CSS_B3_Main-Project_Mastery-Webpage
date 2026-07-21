@@ -168,3 +168,179 @@ a {
   font-size: 40px;
   margin-bottom: 20px;
 }
+
+/* POST CSS */
+.post {
+  padding: 100px 0;
+  background: #f6f6f6;
+}
+
+.post h2 {
+  color: #1b1d2d;
+  font-size: 30px;
+  margin-bottom: 50px;
+}
+
+.post__left,
+.post__right {
+  float: left;
+  width: 50%;
+}
+
+.post__left {
+  padding-right: 50px;
+}
+
+.post__content {
+  padding: 5px 20px;
+  background-color: white;
+}
+
+.post__item {
+  padding: 20px 0;
+  background-color: white;
+}
+
+.post__item:nth-child(2) {
+  border-top: 1px solid rgba(128, 128, 128, 0.2);
+  border-bottom: 1px solid rgba(128, 128, 128, 0.2);
+}
+
+.post__item img {
+  float: left;
+  width: 30%;
+  border-radius: 5px;
+}
+
+.post__item .item__title {
+  position: relative;
+  left: 26px;
+  top: -4px;
+}
+
+.post__item .item__title h3 {
+  color: #1b1d2d;
+}
+
+.post__item .item__title span {
+  color: #939393;
+  margin: 5px 0 10px;
+  display: block;
+}
+
+.post__item .item__title p {
+  color: #585858;
+}
+
+.post__button {
+  text-align: right;
+  margin-top: 25px;
+}
+
+.event__item {
+  padding: 5px 20px;
+  background-color: white;
+}
+
+.event__item--2 {
+  margin-top: 15px;
+}
+
+.content {
+  float: left;
+  width: 20%;
+  padding: 20px 0;
+}
+
+.card {
+  width: 90%;
+  text-align: center;
+}
+
+.card__top {
+  background-color: #fdc800;
+  padding: 20px;
+  border-radius: 5px 5px 0 0;
+}
+
+.card__top p {
+  color: #1b1d2d;
+}
+
+.card__top p:first-child {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.card__bottom {
+  background-color: #002146;
+  padding: 10px 20px;
+  border-radius: 0 0 5px 5px;
+  color: white;
+}
+
+.event__title {
+  padding: 20px;
+}
+
+.event__title h3 {
+  color: #1b1d2d;
+}
+
+.event__title p {
+  margin: 15px 0 10px;
+  color: #636363;
+}
+
+.event__title span {
+  color: #05264a;
+}
+
+.event__title span:first-of-type {
+  display: inline-block;
+  padding-right: 10px;
+  border-right: 1px solid rgba(128, 128, 128, 0.5);
+}
+
+.event__title span:last-of-type {
+  padding-left: 10px;
+}
+
+/* FOOTER CSS */
+.footer {
+  padding: 100px 0;
+  background-color: #002146;
+  color: white;
+}
+
+.footer a {
+  color: white;
+}
+
+.footer__top {
+  padding-bottom: 30px;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.5);
+}
+
+.footer__item {
+  float: left;
+  width: calc(100% / 3);
+}
+
+.footer__item h2 {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.footer__item li {
+  margin: 15px 0;
+}
+
+.footer__item a span {
+  color: #fdc800;
+  margin-right: 10px;
+}
+
+.footer__bottom {
+  margin-top: 30px;
+}
